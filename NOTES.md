@@ -1,10 +1,9 @@
-Batch Image Download 1.0.0, the first release.
+Batch Image Download 1.0.1
 
-- Every picture on a website in two taps: Find images, then Download. Everything comes ticked; untick what you don't want.
-- A built-in browser scrolls the whole page for you and presses "Load more", so pictures that load as you scroll are caught too, even on feeds that unload them again.
-- Finds normal pictures, the largest size the page offers, backgrounds, drawings, video covers and share previews, plus every picture the page downloads.
-- Full-size finder swaps thumbnails for the original where the site has one; duplicates removed (the biggest kept); small icons and trackers hidden.
-- Tap to untick, long-press for full screen, long-press and drag to untick many; filters, search and sorting.
-- Saves to a Gallery album named after the site, or any folder; tidy names; optional JPG/PNG conversion and removal of hidden details.
-- Several links at once, "Next page" galleries, "New only" for sites you've saved from before, a Quick Settings tile and a widget.
-- Advert and tracker blocker, private browsing. No adverts, no tracking, no account. Android 10 or later.
+- Scrolling finishes as soon as a page stops growing or can't scroll further, and pages that scroll an inner panel are now scrolled too. A "Load more" button that never goes away can no longer keep a scan going to the time limit.
+- Animated drawings and canvases are captured once instead of on every pass, and big pages scan faster.
+- Your Gallery shows pictures in the same order as the page.
+- A second download from the same site carries on the numbering (site_004...) instead of Android adding "(1)".
+- With several links, each site's pictures go into that site's own album.
+- Android 10 and 11: sites send pictures the phone can open (no AVIF), and the Gallery accepts every saved picture.
+- Clearer messages when the phone is out of space or its web viewer needs updating; a few rare cases that could leave a scan stuck or close the app are fixed.
