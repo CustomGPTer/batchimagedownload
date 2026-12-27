@@ -1,11 +1,8 @@
-Batch Image Download 1.0.3
+## Batch Image Download 1.0.4
 
-- Fixed: on Android 10, 11 and 12, pictures could fail to be checked or saved.
-- Duplicates are judged by colour as well as shape, so different pictures that look alike in black and white are no longer hidden.
-- Photos taken sideways now show the right way up in the list, full screen and after converting to PNG.
-- Web addresses with accents, spaces or unusual characters now open and download properly.
-- If the web page crashes or Android pauses a long download, the app recovers and tells you, instead of closing.
-- New only works for every site in a several-links search, and Share says when it can only send the first 100.
-- Buttons, History and Settings fit small phones and large text.
+- Now in eleven languages: English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese.
+- Choose yours in Settings, under Language. Batch Image Download starts in English, and Automatic follows your phone's language.
 
 Installs over the earlier version and keeps everything.
+
+Download BatchImageDownload.apk below, or from https://torusapps.com/batchimagedownload/
