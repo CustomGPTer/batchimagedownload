@@ -47,6 +47,7 @@ Batch Image Download finds every picture on a website and saves the ones you wan
 - **Advert blocker:** Around 250 advert and tracker servers are blocked: faster pages, and no advert pictures in your downloads.
 - **Private browsing:** No cookies or sign-ins kept, and nothing added to History.
 - **Wi-Fi only:** Wait for Wi-Fi before fetching, with a one-tap way to use mobile data this time.
+- **Eleven languages:** English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese. Pick one in Settings > Language, or choose Automatic to follow your phone.
 
 > **Please read before you download:** Pictures online usually belong to someone. Only download pictures you have the right to use. [What the law says](https://torusapps.com/law/#batchimagedownload).
 
